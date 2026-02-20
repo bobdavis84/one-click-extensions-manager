@@ -31,7 +31,7 @@
 		"rollup-plugin-copy-glob": "^0.4.1",
 		"rollup-plugin-livereload": "^2.0.5",
 		"rollup-plugin-svelte": "^7.2.2",
-		"svelte": "^4.2.19"
+		"svelte": "^5.53.0"
 	},
 	"webExt": {
 		"sourceDir": "distribution",
